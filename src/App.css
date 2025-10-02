@@ -1,0 +1,51 @@
+
+.background {
+  display: flex;                  
+  flex-direction: column;       
+  justify-content: center;        
+  align-items: center;            
+  height: 100vh;                  
+  width: 100vw;                   
+  transition: background-color 0.3s ease;
+}
+
+.background-active {
+  background-color: lightblue;
+}
+
+
+.emoji-row {
+  display: flex;                  
+  gap: 15px;                      
+  margin-top: 20px;
+}
+
+
+button {
+  font-size: 2rem;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #f0f0f0;
+}
+
+
+.picture-active {
+  border: 2px solid blue;
+  background-color: lightyellow;
+}
+
+
+p {
+  font-size: 1.2rem;
+  margin-top: 20px;
+}
+
+
+
